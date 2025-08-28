@@ -53,8 +53,8 @@ Interviewer/
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/Kaustubh-Rathi/Projects/My_Medical_Chatbot)
-   cd My_Medical_Chatbot
+   git clone https://github.com/Devendra190404/Medical_Chatbot)
+   cd Medical_Chatbot
    ```
 
 
@@ -76,11 +76,6 @@ Interviewer/
      2. Run `3-Compression.ipynb` to compress data.
      3. Run `fiss.py` to create the FAISS index (`knowledge/` outputs).
 
-
-## Demo
-
-Check out a full walkthrough of the AI Medical Chatbot - Interviewer in action! This video demonstrates the interview process, multilingual support, and report generation:  
-[DEMO_OF_WORKING_PROJECT](https://youtu.be/nvnCWA7CdPU?feature=shared)
 
 ## Usage
 
