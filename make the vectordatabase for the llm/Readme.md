@@ -25,7 +25,7 @@ This folder creates a FAISS vector database from medical dialogue data for use i
 
 1. **Clone & Navigate**
    ```bash
-   git clone https://github.com/Kaustubh-Rathi/ai-medical-chatbot-master.git
+   git clone https://github.com/Devendra190404/Medical-chatbot-master.git
    cd ai-medical-chatbot-master/8-Interviewer
    ```
 
